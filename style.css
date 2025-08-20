@@ -1,0 +1,84 @@
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f8f9fa;
+    color: #212529;
+    transition: background 0.3s, color 0.3s;
+}
+
+.container {
+    margin-top: 20px;
+}
+
+
+    border-bottom: 1px solid #ddd;
+}
+
+
+.card {
+    background: #fff;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+    transition: background 0.3s, color 0.3s, border 0.3s;
+}
+
+
+button, .btn {
+    border-radius: 6px;
+}
+
+
+#searchInput {
+    border: 2px solid #ccc;
+    padding: 10px;
+    border-radius: 8px;
+}
+
+
+.page-link {
+    color: #007bff;
+    transition: 0.3s;
+}
+
+.page-link:hover {
+    background: #007bff;
+    color: white;
+}
+
+.page-link.active {
+    background: #007bff;
+    color: white !important;
+}
+
+
+body.dark-mode {
+    background: #121212;
+    color: #e4e4e4;
+}
+
+body.dark-mode .navbar {
+    background: #1f1f1f !important;
+    border-bottom: 1px solid #444;
+}
+
+body.dark-mode .card {
+    background: #1e1e1e;
+    border: 1px solid #444;
+    color: #f0f0f0;
+}
+
+body.dark-mode #searchInput {
+    background: #2a2a2a;
+    color: white;
+    border: 2px solid #555;
+}
+
+body.dark-mode .page-link {
+    color: #0dcaf0;
+}
+
+body.dark-mode .page-link.active {
+    background: #0dcaf0;
+    color: black !important;
+}
